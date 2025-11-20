@@ -1,0 +1,67 @@
+
+  <div style="
+    background-color: #0a1f44;
+    color: #e0e6f1;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  ">
+    <h3 style="
+      color: #4da3ff;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 10px;
+      text-align: center;
+    ">
+      Hello ${student.fullname},
+    </h3>
+
+    <p style="
+      font-size: 16px;
+      line-height: 1.6;
+      color: #d0d8e8;
+    ">
+      Here are your results for the exam 
+      <b style="color: #66b3ff;">${exam.title}</b>:
+    </p>
+
+    <div style="
+      background-color: #102a5c;
+      border-left: 4px solid #4da3ff;
+      padding: 15px 20px;
+      border-radius: 6px;
+      margin: 20px 0;
+    ">
+      <p style="margin: 8px 0; font-size: 16px;">
+        <b style="color: #4da3ff;">Score:</b> ${sub.score}
+      </p>
+      <p style="margin: 8px 0; font-size: 16px;">
+        <b style="color: #4da3ff;">Total Questions:</b> ${exam.questions.length}
+      </p>
+      <p style="margin: 8px 0; font-size: 16px;">
+        <b style="color: #4da3ff;">Start Time:</b> ${new Date(exam.startTime).toLocaleString('en-NG', { timeZone: 'Africa/Lagos' })}
+      </p>
+      <p style="margin: 8px 0; font-size: 16px;">
+        <b style="color: #4da3ff;">End Time:</b> ${new Date(exam.endTime).toLocaleString('en-NG', { timeZone: 'Africa/Lagos' })}
+      </p>
+    </div>
+
+    <p style="
+      font-size: 15px;
+      color: #b0bdd6;
+      text-align: center;
+    ">
+      Thank you for participating!
+    </p>
+
+    <hr style="border: none; border-top: 1px solid #1e3a8a; margin: 30px 0;">
+
+    <div style="text-align: center; font-size: 13px; color: #b0bdd6;">
+      <p>— <span style="color: #4da3ff; font-weight: bold;">OldSkul</span> Exam System</p>
+      <p>If you have questions, reply to this email and we'll help out.</p>
+      <p style="margin-top: 15px;">© ${new Date().getFullYear()} <span style="color: #4da3ff; font-weight: bold;">OldSkul</span>. All rights reserved.</p>
+    </div>
+  </div>
+`;
